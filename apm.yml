@@ -1,0 +1,14 @@
+name: catorce-apm-sample
+version: 1.0.0
+description: チーム向けの Codex スキルと共通ルールを APM で配布する研修用サンプル
+author: Catorce
+# Which agent platforms to deploy to (uncomment to pin):
+# targets:
+#   - copilot
+#   - claude
+
+dependencies:
+  apm: []
+  mcp: []
+includes: auto
+scripts: {}

@@ -1,0 +1,10 @@
+# 使う側のプロジェクトに置く apm.yml の例です。
+# このフォルダ単体では配布パッケージではありません。
+# 自分のリポジトリのルートに同じ内容を置き、`apm install` と `apm compile` を実行してください。
+name: consumer-example
+version: 1.0.0
+targets:
+  - codex
+dependencies:
+  apm:
+    - kazukiizutani-spacedata/catorce-apm-sample#v1.0.0

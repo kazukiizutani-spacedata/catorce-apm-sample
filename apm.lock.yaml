@@ -1,0 +1,28 @@
+lockfile_version: '4'
+apm_version: 0.39.4
+manifest_targets: []
+dependencies: []
+deployments:
+- kind: project-relative
+  target: codex
+  value: .agents/skills/php-security-review
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/php-security-review/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:9fd32e16d9eebb04c5fc06bc983be1497296da53add87cc58afbd902e83ae30f
+local_deployed_files:
+- .agents/skills/php-security-review
+- .agents/skills/php-security-review/SKILL.md
+local_deployed_file_hashes:
+  .agents/skills/php-security-review/SKILL.md: sha256:9fd32e16d9eebb04c5fc06bc983be1497296da53add87cc58afbd902e83ae30f

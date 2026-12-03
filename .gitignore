@@ -1,0 +1,8 @@
+# APM dependencies
+apm_modules/
+
+# Local APM state and compile/install outputs (consumers generate these)
+.apm-local/
+.agents/
+.codex/
+AGENTS.md
